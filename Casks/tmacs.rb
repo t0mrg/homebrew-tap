@@ -7,7 +7,7 @@ cask "tmacs" do
   desc "Native macOS client for remote tmux sessions over SSH"
   homepage "https://github.com/t0mrg/TMacs"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "TMacs.app"
 
