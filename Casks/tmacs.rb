@@ -1,6 +1,6 @@
 cask "tmacs" do
-  version "0.3.0"
-  sha256 "f791133c1b5d55e00d4d111cb5a51c31485f411a5ae46e230d8aa12f367ef760"
+  version "0.4.0"
+  sha256 "f9a7b671f6b72a110490a73640e690f753582dbcf5364c6263f2f13280bb78ee"
 
   url "https://github.com/t0mrg/TMacs/releases/download/v#{version}/TMacs.dmg"
   name "TMacs"
