@@ -1,6 +1,6 @@
 cask "tmacs" do
-  version "0.5.1"
-  sha256 "7ac93d48a70d341577bf4bc5fe2c4148ecf602e941b7b6bfc08ddd3f9c7b67ca"
+  version "0.5.2"
+  sha256 "ecf5da17677e5286f940815fc898319cab749f82fbf65712b2a8690ec6333042"
 
   url "https://github.com/t0mrg/TMacs/releases/download/v#{version}/TMacs.dmg"
   name "TMacs"
@@ -10,12 +10,6 @@ cask "tmacs" do
   depends_on macos: :sequoia
 
   app "TMacs.app"
-
-  # Only needed while the app is not notarised
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/TMacs.app"]
-  end
 
   zap trash: [
     "~/.tmacs",
